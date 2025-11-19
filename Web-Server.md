@@ -1,0 +1,1 @@
+The web server component is built using FastAPI and scrapes the `https://concordiauniversity.libcal.com/reserve/webster` site to obtain actual reservation information.
